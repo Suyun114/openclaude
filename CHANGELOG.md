@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.25.1](https://github.com/Gitlawb/openclaude/compare/v0.25.0...v0.25.1) (2026-07-22)
+
+
+### Bug Fixes
+
+* **bridge:** truncate derived session titles on grapheme boundaries ([#1982](https://github.com/Gitlawb/openclaude/issues/1982)) ([a6b3d7a](https://github.com/Gitlawb/openclaude/commit/a6b3d7a209243c267889aa0e9e3d44700364fb54))
+
 ## [0.25.0](https://github.com/Gitlawb/openclaude/compare/v0.24.0...v0.25.0) (2026-07-20)
 
 
